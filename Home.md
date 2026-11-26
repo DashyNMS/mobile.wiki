@@ -27,6 +27,7 @@ These pages cover DashyNMS Mobile 2.0. What you see depends on your LibreNMS per
 - [Schedule maintenance and rediscover devices](Schedule-maintenance-and-rediscover-devices): before and after planned work.
 - [Read logs](Read-logs): the event log, the alert log and Graylog.
 - [Use maps, neighbours and health readings](Use-maps-neighbours-and-health-readings): sites, links and sensors.
+- [Find where something is connected](Find-where-something-is-connected): Network Search, by address, MAC or name.
 - [Ask about your network with Intelligence](Ask-about-your-network-with-Intelligence): answers from Apple Intelligence on your iPhone or iPad.
 
 ## Set up the app

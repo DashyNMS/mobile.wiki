@@ -18,6 +18,7 @@
 - [Schedule maintenance and rediscover devices](Schedule-maintenance-and-rediscover-devices)
 - [Read logs](Read-logs)
 - [Use maps, neighbours and health readings](Use-maps-neighbours-and-health-readings)
+- [Find where something is connected](Find-where-something-is-connected)
 - [Ask about your network with Intelligence](Ask-about-your-network-with-Intelligence)
 
 **Set up the app**
