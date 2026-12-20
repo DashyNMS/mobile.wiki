@@ -31,6 +31,7 @@ Tap a device to open it. Its page starts with:
 The cards below cover ping response, alerts, availability, resources, sensors, connections and the busiest ports. Tap a card for its full page. Depending on the device, there are also pages for:
 
 - [ports and graphs](Check-ports-and-graphs);
+- transceivers (on LibreNMS 26.12 and later), with pluggable module details, link state, lane-by-lane DDM optical readings, graph links and CSV export;
 - neighbours, as a list and a diagram;
 - VLANs, MAC addresses (FDB) and ARP;
 - routing (BGP, OSPF and VRFs), wireless and inventory;
