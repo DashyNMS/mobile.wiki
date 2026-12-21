@@ -14,6 +14,7 @@
 - [Investigate and acknowledge alerts](Investigate-and-acknowledge-alerts)
 - [Choose which alerts notify you](Choose-which-alerts-notify-you)
 - [Find and investigate a device](Find-and-investigate-a-device)
+- [Review firmware vulnerabilities](Review-firmware-vulnerabilities)
 - [Check ports and graphs](Check-ports-and-graphs)
 - [Schedule maintenance and rediscover devices](Schedule-maintenance-and-rediscover-devices)
 - [Read logs](Read-logs)
